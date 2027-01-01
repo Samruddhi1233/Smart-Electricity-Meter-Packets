@@ -24,3 +24,15 @@ Space Complexity: O(1)
 
 1. Structure: Stores meter ID, customer name and units consumed.
 2. Union: Stores prepaid balance or postpaid bill amount.
+SMART ELECTRICITY METER
+
+Enter Meter ID: 102
+Enter Customer Name: Kavya
+Enter Units Consumed: 20
+
+1. Prepaid
+2. Postpaid
+
+Enter Packet Type: 2
+
+Electricity Bill: 100.00
